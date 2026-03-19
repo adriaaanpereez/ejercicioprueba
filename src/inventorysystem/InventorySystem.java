@@ -18,5 +18,8 @@ public class InventorySystem {
         int precio;
         
     }
+    public void ConsultarStock(){
+        
+    }
     
 }
